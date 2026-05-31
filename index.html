@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Museos de Guatemala: Historia, Arte y Cultura</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f1e8;
+    color:#333;
+}
+
+header{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url("img/colonial.jpg");
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+    background:rgba(74,44,28,0.95);
+    padding:15px;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    list-style:none;
+}
+
+nav ul li{
+    margin:10px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#f8d57e;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:800px;
+    font-size:1.3rem;
+}
+
+.btn{
+    margin-top:25px;
+    display:inline-block;
+    background:#d4a017;
+    color:white;
+    padding:15px 30px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.titulo{
+    text-align:center;
+    color:#4a2c1c;
+    margin-bottom:40px;
+    font-size:2.5rem;
+}
+
+.museos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    color:#4a2c1c;
+    margin-bottom:10px;
+}
+
+.card-content p{
+    margin-bottom:15px;
+}
+
+.card-content a{
+    display:inline-block;
+    text-decoration:none;
+    background:#4a2c1c;
+    color:white;
+    padding:10px 20px;
+    border-radius:20px;
+}
+
+.resena{
+    background:white;
+    margin-bottom:30px;
+    padding:30px;
+    border-left:8px solid #d4a017;
+    border-radius:10px;
+    box-shadow:0 5px 10px rgba(0,0,0,.1);
+}
+
+.resena h3{
+    color:#4a2c1c;
+    margin-bottom:10px;
+}
+
+footer{
+    background:#4a2c1c;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<nav>
+<ul>
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#museos">Museos</a></li>
+<li><a href="#resenas">Reseñas</a></li>
+</ul>
+</nav>
+
+<div class="hero" id="inicio">
+<h1>Museos de Guatemala</h1>
+<p>
+Un recorrido por la historia, el arte, la arqueología y las tradiciones
+que forman parte del patrimonio cultural guatemalteco.
+</p>
+
+<a href="#museos" class="btn">Explorar Museos</a>
+
+</div>
+
+</header>
+
+<section id="museos">
+
+<h2 class="titulo">Galería de Museos</h2>
+
+<div class="museos">
+
+<div class="card">
+<img src="img/plateria.jpg">
+<div class="card-content">
+<h3>Museo de la Platería</h3>
+<p>Arte y tradición en piezas de plata colonial.</p>
+<a href="#plateria">Ver reseña</a>
+</div>
+</div>
+
+<div class="card">
+<img src="img/prehispanico.jpg">
+<div class="card-content">
+<h3>Arte Prehispánico</h3>
+<p>La riqueza cultural de las civilizaciones mayas.</p>
+<a href="#prehispanico">Ver reseña</a>
+</div>
+</div>
+
+<div class="card">
+<img src="img/farmacia.jpg">
+<div class="card-content">
+<h3>Farmacia Antigua</h3>
+<p>Instrumentos y medicamentos históricos.</p>
+<a href="#farmacia">Ver reseña</a>
+</div>
+</div>
+
+<div class="card">
+<img src="img/criptas.jpg">
+<div class="card-content">
+<h3>Criptas Coloniales</h3>
+<p>Espacios funerarios de la época colonial.</p>
+<a href="#criptas">Ver reseña</a>
+</div>
+</div>
+
+<div class="card">
+<img src="img/arqueologia.jpg">
+<div class="card-content">
+<h3>Arqueología de Campo</h3>
+<p>Descubrimientos y estudios arqueológicos.</p>
+<a href="#arqueologia">Ver reseña</a>
+</div>
+</div>
+
+<div class="card">
+<img src="img/colonial.jpg">
+<div class="card-content">
+<h3>Museo de Arte Colonial</h3>
+<p>Pinturas y esculturas de la época colonial.</p>
+<a href="#colonial">Ver reseña</a>
+</div>
+</div>
+
+<div class="card">
+<img src="img/artesanias.jpg">
+<div class="card-content">
+<h3>Galería de Artesanías</h3>
+<p>Textiles y artes populares guatemaltecas.</p>
+<a href="#artesanias">Ver reseña</a>
+</div>
+</div>
+
+<div class="card">
+<img src="img/cereria.jpg">
+<div class="card-content">
+<h3>Museo de Cerería</h3>
+<p>La tradición de la elaboración de velas.</p>
+<a href="#cereria">Ver reseña</a>
+</div>
+</div>
+
+<div class="card">
+<img src="img/vidrio.jpg">
+<div class="card-content">
+<h3>Museo del Vidrio</h3>
+<p>Historia y arte del trabajo en vidrio.</p>
+<a href="#vidrio">Ver reseña</a>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="resenas">
+
+<h2 class="titulo">Reseñas de los Museos</h2>
+
+<div class="resena" id="plateria">
+<h3>Museo de la Platería</h3>
+<p>Presenta una colección de piezas de plata que muestran el trabajo artesanal y la importancia económica de este oficio durante la época colonial en Guatemala.</p>
+</div>
+
+<div class="resena" id="prehispanico">
+<h3>Museo de Arte Prehispánico</h3>
+<p>Conserva esculturas, cerámicas y objetos ceremoniales que permiten comprender la cosmovisión y el desarrollo de las antiguas civilizaciones mayas.</p>
+</div>
+
+<div class="resena" id="farmacia">
+<h3>Museo de la Farmacia Antigua</h3>
+<p>Exhibe frascos, instrumentos médicos y fórmulas utilizadas en siglos anteriores para el tratamiento de enfermedades.</p>
+</div>
+
+<div class="resena" id="criptas">
+<h3>Museo de Criptas Coloniales</h3>
+<p>Permite conocer las prácticas funerarias y la arquitectura religiosa que caracterizaron la época colonial.</p>
+</div>
+
+<div class="resena" id="arqueologia">
+<h3>Museo de Arqueología de Campo</h3>
+<p>Presenta hallazgos arqueológicos y explica los procesos de excavación e investigación realizados por especialistas.</p>
+</div>
+
+<div class="resena" id="colonial">
+<h3>Museo de Arte Colonial</h3>
+<p>Resguarda pinturas, esculturas y objetos religiosos que reflejan la influencia artística europea en Guatemala.</p>
+</div>
+
+<div class="resena" id="artesanias">
+<h3>Galería de Artesanías</h3>
+<p>Muestra textiles, tallados y diversas expresiones artesanales que representan la identidad cultural de distintas regiones del país.</p>
+</div>
+
+<div class="resena" id="cereria">
+<h3>Museo de Cerería</h3>
+<p>Explica el proceso tradicional de fabricación de velas utilizadas en celebraciones religiosas y culturales.</p>
+</div>
+
+<div class="resena" id="vidrio">
+<h3>Museo del Vidrio</h3>
+<p>Exhibe técnicas, herramientas y obras elaboradas en vidrio, destacando la creatividad y el desarrollo artesanal.</p>
+</div>
+
+</section>
+
+<footer>
+<h3>Museos de Guatemala: Historia, Arte y Cultura</h3>
+<p>Proyecto Universitario - Patrimonio Cultural Guatemalteco</p>
+</footer>
+
+</body>
+</html>
